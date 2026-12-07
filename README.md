@@ -4,7 +4,7 @@
   # Hi there 👋, I'm Junkai Tan / 谭浚楷
   
   **M.Eng & B.Eng @ Xi'an Jiaotong University (XJTU)**  
-  **Incoming Ph.D. Student @ The Hong Kong Polytechnic University (PolyU)**  
+  **Ph.D. Student @ The Hong Kong Polytechnic University (PolyU)**  
   **Personal Website: [tanjunkai2001.github.io](https://tanjunkai2001.github.io/)**
   
   [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=KrOQdKAAAAAJ&hl=zh-CN)
